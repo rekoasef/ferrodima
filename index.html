@@ -7,28 +7,23 @@
   <meta name="theme-color" content="#0a0a0a">
   <title>Ferrodima SRL · Fundición de Hierro Nodular y Gris</title>
 
-  <!-- Google Fonts: Barlow Condensed + Barlow + Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 
-  <!-- EmailJS SDK -->
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
-
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- ========== SKIP LINK (a11y) ========== -->
   <a href="#main-content" class="skip-link">Saltar al contenido</a>
 
-  <!-- ========== NAV ========== -->
+  <!-- NAV -->
   <header class="nav" id="nav" role="banner">
     <div class="nav__inner">
       <a href="#inicio" class="nav__logo" aria-label="Ferrodima SRL — Inicio">
         <span class="logo-ferro">FERRO</span><span class="logo-dima">DIMA</span><span class="logo-srl">SRL</span>
       </a>
-
       <nav class="nav__links" id="nav-links" aria-label="Navegación principal">
         <a href="#inicio"    class="nav__link" data-section="inicio">Inicio</a>
         <a href="#nosotros"  class="nav__link" data-section="nosotros">Quiénes somos</a>
@@ -36,9 +31,7 @@
         <a href="#productos" class="nav__link" data-section="productos">Productos</a>
         <a href="#contacto"  class="nav__link" data-section="contacto">Contacto</a>
       </nav>
-
       <a href="#contacto" class="btn btn--outline-orange nav__cta">Consultar</a>
-
       <button class="nav__hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
         <span class="hamburger__line"></span>
         <span class="hamburger__line"></span>
@@ -47,7 +40,6 @@
     </div>
   </header>
 
-  <!-- Mobile menu overlay -->
   <div class="mobile-menu" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="Menú de navegación">
     <nav class="mobile-menu__links" aria-label="Navegación móvil">
       <a href="#inicio"    class="mobile-menu__link">Inicio</a>
@@ -61,14 +53,20 @@
 
   <main id="main-content">
 
-    <!-- ========== HERO ========== -->
+    <!-- HERO -->
     <section class="hero" id="inicio" aria-label="Inicio">
+
+      <!-- Decorative background layers -->
+      <div class="hero__grid"  aria-hidden="true"></div>
+      <div class="hero__glow"  aria-hidden="true"></div>
+      <div class="hero__glow2" aria-hidden="true"></div>
+
       <div class="hero__content">
-        <span class="badge badge--orange">LAS PAREJAS · SANTA FE</span>
+        <span class="badge badge--orange hero__badge">LAS PAREJAS · SANTA FE</span>
 
         <h1 class="hero__title">
-          <span class="hero__title-line">FUNDICIÓN DE HIERRO</span>
-          <span class="hero__title-line">
+          <span class="hero__title-line hero__title-line--1">FUNDICIÓN DE HIERRO</span>
+          <span class="hero__title-line hero__title-line--2">
             <span class="text-orange">NODULAR</span> Y GRIS
           </span>
         </h1>
@@ -84,44 +82,87 @@
         </div>
       </div>
 
-      <!-- Decorative SVG — industrial molten metal shape -->
+      <!-- Enhanced SVG decoration -->
       <div class="hero__deco" aria-hidden="true">
         <svg viewBox="0 0 480 520" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-          <!-- Background panel -->
           <polygon points="60,0 480,0 480,520 0,520" fill="#111111"/>
-          <!-- Diagonal slash accent -->
           <polygon points="60,0 120,0 60,80" fill="#1a1a1a"/>
+          <!-- Grid lines -->
+          <line x1="60" y1="100" x2="480" y2="100" stroke="#1e1e1e" stroke-width="1"/>
+          <line x1="60" y1="200" x2="480" y2="200" stroke="#1e1e1e" stroke-width="1"/>
+          <line x1="60" y1="300" x2="480" y2="300" stroke="#1e1e1e" stroke-width="1"/>
+          <line x1="60" y1="400" x2="480" y2="400" stroke="#1e1e1e" stroke-width="1"/>
+          <line x1="160" y1="0"   x2="160" y2="520" stroke="#1e1e1e" stroke-width="1"/>
+          <line x1="260" y1="0"   x2="260" y2="520" stroke="#1e1e1e" stroke-width="1"/>
+          <line x1="360" y1="0"   x2="360" y2="520" stroke="#1e1e1e" stroke-width="1"/>
           <!-- Heavy vertical bar -->
           <rect x="40" y="0" width="8" height="520" fill="#1e1e1e"/>
-          <!-- Industrial cross beam -->
-          <rect x="60" y="200" width="360" height="6" fill="#1e1e1e"/>
-          <rect x="60" y="300" width="360" height="3" fill="#1a1a1a"/>
-          <!-- Orange accent lines -->
-          <rect x="40" y="0"   width="8" height="120" fill="#FF6B00" opacity="0.8"/>
-          <rect x="60" y="200" width="120" height="6"  fill="#FF6B00" opacity="0.6"/>
-          <!-- Large structural hexagon outline — iron casting mold -->
-          <polygon points="240,80 340,135 340,245 240,300 140,245 140,135"
+          <!-- Orange accent -->
+          <rect x="40" y="0"   width="8" height="140" fill="#FF6B00" opacity="0.85"/>
+          <!-- Cross beams -->
+          <rect x="60" y="200" width="360" height="3" fill="#252525"/>
+          <rect x="60" y="200" width="80"  height="3" fill="#FF6B00" opacity="0.5"/>
+          <!-- Outer hexagon -->
+          <polygon points="240,60 356,123 356,251 240,314 124,251 124,123"
                    stroke="#252525" stroke-width="2" fill="none"/>
-          <polygon points="240,100 322,143 322,235 240,278 158,235 158,143"
-                   stroke="#1e1e1e" stroke-width="1" fill="#151515"/>
-          <!-- Center orange dot — pour point -->
-          <circle cx="240" cy="190" r="12" fill="#FF6B00" opacity="0.9"/>
-          <circle cx="240" cy="190" r="20" stroke="#FF6B00" stroke-width="1" fill="none" opacity="0.3"/>
-          <circle cx="240" cy="190" r="32" stroke="#FF6B00" stroke-width="0.5" fill="none" opacity="0.15"/>
-          <!-- Crosshair lines -->
-          <line x1="240" y1="120" x2="240" y2="158" stroke="#FF6B00" stroke-width="1" opacity="0.5"/>
-          <line x1="240" y1="222" x2="240" y2="260" stroke="#FF6B00" stroke-width="1" opacity="0.5"/>
-          <line x1="170" y1="190" x2="208" y2="190" stroke="#FF6B00" stroke-width="1" opacity="0.5"/>
-          <line x1="272" y1="190" x2="310" y2="190" stroke="#FF6B00" stroke-width="1" opacity="0.5"/>
-          <!-- Corner details -->
-          <rect x="420" y="380" width="60" height="140" fill="#151515"/>
-          <rect x="428" y="388" width="44" height="4"  fill="#252525"/>
-          <rect x="428" y="400" width="44" height="2"  fill="#252525"/>
-          <rect x="428" y="410" width="28" height="2"  fill="#FF6B00" opacity="0.4"/>
+          <!-- Inner hexagon -->
+          <polygon points="240,86 332,137 332,239 240,290 148,239 148,137"
+                   stroke="#1e1e1e" stroke-width="1.5" fill="#151515"/>
+          <!-- Center: molten point glow -->
+          <circle cx="240" cy="188" r="40" fill="url(#heroGlow)" opacity="0.25"/>
+          <circle cx="240" cy="188" r="26" stroke="#FF6B00" stroke-width="1" fill="none" opacity="0.2"/>
+          <circle cx="240" cy="188" r="16" stroke="#FF6B00" stroke-width="1.5" fill="none" opacity="0.45"/>
+          <circle cx="240" cy="188" r="10" fill="#1a1a1a" stroke="#FF6B00" stroke-width="1.5" opacity="0.8"/>
+          <circle cx="240" cy="188" r="5"  fill="#FF6B00" class="hero-dot-pulse"/>
+          <!-- Crosshair -->
+          <line x1="240" y1="112" x2="240" y2="172" stroke="#FF6B00" stroke-width="1.5" opacity="0.6"/>
+          <line x1="240" y1="204" x2="240" y2="264" stroke="#FF6B00" stroke-width="1.5" opacity="0.6"/>
+          <line x1="164" y1="188" x2="224" y2="188" stroke="#FF6B00" stroke-width="1.5" opacity="0.6"/>
+          <line x1="256" y1="188" x2="316" y2="188" stroke="#FF6B00" stroke-width="1.5" opacity="0.6"/>
+          <!-- Corner tech detail -->
+          <rect x="416" y="376" width="64" height="144" fill="#151515"/>
+          <rect x="424" y="384" width="48" height="4"  fill="#252525"/>
+          <rect x="424" y="396" width="48" height="2"  fill="#252525"/>
+          <rect x="424" y="406" width="32" height="2"  fill="#FF6B00" opacity="0.45"/>
+          <rect x="424" y="414" width="24" height="2"  fill="#FF6B00" opacity="0.25"/>
+          <!-- Small data dots -->
+          <circle cx="424" cy="460" r="2" fill="#FF6B00" opacity="0.5"/>
+          <circle cx="436" cy="460" r="2" fill="#333"/>
+          <circle cx="448" cy="460" r="2" fill="#333"/>
+          <circle cx="460" cy="460" r="2" fill="#FF6B00" opacity="0.3"/>
           <!-- Bottom bar -->
           <rect x="60" y="490" width="360" height="2" fill="#252525"/>
-          <rect x="60" y="490" width="80"  height="2" fill="#FF6B00" opacity="0.5"/>
+          <rect x="60" y="490" width="100" height="2" fill="#FF6B00" opacity="0.55"/>
+
+          <defs>
+            <radialGradient id="heroGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%"   stop-color="#FF6B00"/>
+              <stop offset="100%" stop-color="#FF6B00" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
         </svg>
+      </div>
+
+      <!-- Stats strip -->
+      <div class="hero__stats-strip" aria-label="Estadísticas">
+        <div class="hero__stat">
+          <span class="hero__stat-value">
+            <span class="hero__stat-number" data-target="38">0</span>+
+          </span>
+          <span class="hero__stat-label">Años de experiencia</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-value">
+            +<span class="hero__stat-number" data-target="60">0</span>
+          </span>
+          <span class="hero__stat-label">Productos distintos</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-value">
+            <span class="hero__stat-number" data-target="2400">0</span>m²
+          </span>
+          <span class="hero__stat-label">Planta productiva</span>
+        </div>
       </div>
 
       <!-- Scroll indicator -->
@@ -130,7 +171,7 @@
       </div>
     </section>
 
-    <!-- ========== QUIÉNES SOMOS ========== -->
+    <!-- QUIÉNES SOMOS -->
     <section class="section section--surface" id="nosotros" aria-labelledby="nosotros-heading">
       <div class="container">
         <div class="section__header reveal">
@@ -175,7 +216,7 @@
       </div>
     </section>
 
-    <!-- ========== SERVICIOS ========== -->
+    <!-- SERVICIOS -->
     <section class="section" id="servicios" aria-labelledby="servicios-heading">
       <div class="container">
         <div class="section__header reveal">
@@ -187,7 +228,6 @@
 
           <article class="service-card reveal">
             <div class="service-card__icon" aria-hidden="true">
-              <!-- Flame SVG -->
               <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M24 4C24 4 14 16 14 26C14 31.523 18.477 36 24 36C29.523 36 34 31.523 34 26C34 21 30 18 30 18C30 18 31 23 28 25C28 25 26 20 24 16C24 16 22 22 18 24C18 24 16 21 18 18C15 21 14 24 14 26C14 31.523 18.477 36 24 36" stroke="#FF6B00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                 <path d="M24 36C24 36 20 33 20 29C20 26.239 21.791 24 24 24C26.209 24 28 26.239 28 29C28 33 24 36 24 36Z" fill="#FF6B00" opacity="0.3"/>
@@ -203,7 +243,6 @@
 
           <article class="service-card reveal" style="--delay: 0.1s">
             <div class="service-card__icon" aria-hidden="true">
-              <!-- Gear SVG -->
               <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <circle cx="24" cy="24" r="6" stroke="#FF6B00" stroke-width="2"/>
                 <path d="M24 4V10M24 38V44M4 24H10M38 24H44M8.686 8.686L12.929 12.929M35.071 35.071L39.314 39.314M39.314 8.686L35.071 12.929M12.929 35.071L8.686 39.314" stroke="#FF6B00" stroke-width="2" stroke-linecap="round"/>
@@ -219,7 +258,6 @@
 
           <article class="service-card reveal" style="--delay: 0.2s">
             <div class="service-card__icon" aria-hidden="true">
-              <!-- Lathe/CNC SVG -->
               <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect x="6" y="28" width="36" height="8" rx="1" stroke="#FF6B00" stroke-width="2"/>
                 <rect x="10" y="20" width="28" height="8" stroke="#FF6B00" stroke-width="1.5"/>
@@ -242,25 +280,31 @@
       </div>
     </section>
 
-    <!-- ========== PRODUCTOS ========== -->
+    <!-- PRODUCTOS -->
     <section class="section section--surface" id="productos" aria-labelledby="productos-heading">
       <div class="container">
         <div class="section__header reveal">
           <span class="badge">CATÁLOGO</span>
           <h2 id="productos-heading" class="section__title">Nuestros productos</h2>
+          <p class="section__subtitle">Hacé clic en cualquier producto para ver detalles y especificaciones técnicas.</p>
         </div>
 
         <div class="products-grid">
 
-          <article class="product-card reveal">
-            <div class="product-card__image" role="img" aria-label="Bancadas de hierro">
-              <svg viewBox="0 0 80 80" fill="none" aria-hidden="true">
-                <rect x="10" y="30" width="60" height="20" stroke="#444" stroke-width="2" fill="#222"/>
-                <rect x="14" y="50" width="10" height="16" fill="#333"/>
-                <rect x="56" y="50" width="10" height="16" fill="#333"/>
-                <rect x="10" y="28" width="60" height="4"  fill="#3a3a3a"/>
-                <line x1="10" y1="40" x2="70" y2="40" stroke="#555" stroke-width="1"/>
-              </svg>
+          <article class="product-card reveal" data-product="bancadas" tabindex="0" role="button" aria-label="Ver detalles de Bancadas">
+            <div class="product-card__image">
+              <img
+                src="https://images.unsplash.com/photo-1504328345571-b951cf47a00e?w=500&h=500&fit=crop&q=80"
+                alt="Bancadas de hierro fundido"
+                loading="lazy">
+              <div class="product-card__overlay" aria-hidden="true">
+                <span class="product-card__overlay-label">
+                  Ver detalles
+                  <svg width="14" height="14" viewBox="0 0 20 20" fill="none">
+                    <path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </div>
             </div>
             <div class="product-card__info">
               <span class="badge badge--sm badge--gray">Hierro Gris</span>
@@ -268,17 +312,20 @@
             </div>
           </article>
 
-          <article class="product-card reveal" style="--delay: 0.05s">
-            <div class="product-card__image" role="img" aria-label="Cojinetes">
-              <svg viewBox="0 0 80 80" fill="none" aria-hidden="true">
-                <circle cx="40" cy="40" r="28" stroke="#444" stroke-width="2" fill="#222"/>
-                <circle cx="40" cy="40" r="18" stroke="#333" stroke-width="1.5" fill="#1a1a1a"/>
-                <circle cx="40" cy="40" r="8"  fill="#2a2a2a" stroke="#555" stroke-width="1"/>
-                <circle cx="40" cy="16" r="3" fill="#444"/>
-                <circle cx="40" cy="64" r="3" fill="#444"/>
-                <circle cx="16" cy="40" r="3" fill="#444"/>
-                <circle cx="64" cy="40" r="3" fill="#444"/>
-              </svg>
+          <article class="product-card reveal" data-product="cojinetes" tabindex="0" role="button" aria-label="Ver detalles de Cojinetes" style="--delay: 0.05s">
+            <div class="product-card__image">
+              <img
+                src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=500&h=500&fit=crop&q=80"
+                alt="Cojinetes de hierro gris"
+                loading="lazy">
+              <div class="product-card__overlay" aria-hidden="true">
+                <span class="product-card__overlay-label">
+                  Ver detalles
+                  <svg width="14" height="14" viewBox="0 0 20 20" fill="none">
+                    <path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </div>
             </div>
             <div class="product-card__info">
               <span class="badge badge--sm badge--gray">Hierro Gris</span>
@@ -286,14 +333,20 @@
             </div>
           </article>
 
-          <article class="product-card reveal" style="--delay: 0.1s">
-            <div class="product-card__image" role="img" aria-label="Carreteles Separadores">
-              <svg viewBox="0 0 80 80" fill="none" aria-hidden="true">
-                <rect x="28" y="10" width="24" height="60" rx="2" stroke="#444" stroke-width="2" fill="#222"/>
-                <ellipse cx="40" cy="10" rx="18" ry="6" fill="#2d2d2d" stroke="#444" stroke-width="1.5"/>
-                <ellipse cx="40" cy="70" rx="18" ry="6" fill="#2d2d2d" stroke="#444" stroke-width="1.5"/>
-                <line x1="40" y1="10" x2="40" y2="70" stroke="#555" stroke-width="1" stroke-dasharray="4 3"/>
-              </svg>
+          <article class="product-card reveal" data-product="carreteles" tabindex="0" role="button" aria-label="Ver detalles de Carreteles Separadores" style="--delay: 0.1s">
+            <div class="product-card__image">
+              <img
+                src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?w=500&h=500&fit=crop&q=80"
+                alt="Carreteles Separadores"
+                loading="lazy">
+              <div class="product-card__overlay" aria-hidden="true">
+                <span class="product-card__overlay-label">
+                  Ver detalles
+                  <svg width="14" height="14" viewBox="0 0 20 20" fill="none">
+                    <path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </div>
             </div>
             <div class="product-card__info">
               <span class="badge badge--sm badge--orange-dim">Nodular</span>
@@ -301,14 +354,20 @@
             </div>
           </article>
 
-          <article class="product-card reveal" style="--delay: 0.15s">
-            <div class="product-card__image" role="img" aria-label="Puntas de Paquete">
-              <svg viewBox="0 0 80 80" fill="none" aria-hidden="true">
-                <polygon points="40,10 65,55 15,55" stroke="#444" stroke-width="2" fill="#222"/>
-                <polygon points="40,22 58,52 22,52" fill="#2a2a2a" stroke="#333" stroke-width="1"/>
-                <line x1="40" y1="10" x2="40" y2="55" stroke="#555" stroke-width="1" stroke-dasharray="3 3"/>
-                <rect x="22" y="55" width="36" height="14" fill="#2d2d2d" stroke="#444" stroke-width="1.5"/>
-              </svg>
+          <article class="product-card reveal" data-product="puntas" tabindex="0" role="button" aria-label="Ver detalles de Puntas de Paquete" style="--delay: 0.15s">
+            <div class="product-card__image">
+              <img
+                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop&q=80"
+                alt="Puntas de Paquete"
+                loading="lazy">
+              <div class="product-card__overlay" aria-hidden="true">
+                <span class="product-card__overlay-label">
+                  Ver detalles
+                  <svg width="14" height="14" viewBox="0 0 20 20" fill="none">
+                    <path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </div>
             </div>
             <div class="product-card__info">
               <span class="badge badge--sm badge--orange-dim">Nodular</span>
@@ -316,13 +375,20 @@
             </div>
           </article>
 
-          <article class="product-card reveal" style="--delay: 0.2s">
-            <div class="product-card__image" role="img" aria-label="Repuestos Sembradora">
-              <svg viewBox="0 0 80 80" fill="none" aria-hidden="true">
-                <circle cx="40" cy="40" r="24" stroke="#444" stroke-width="2" fill="#222"/>
-                <path d="M40 16 L44 30 L58 26 L50 38 L64 40 L50 42 L58 54 L44 50 L40 64 L36 50 L22 54 L30 42 L16 40 L30 38 L22 26 L36 30 Z" stroke="#555" stroke-width="1" fill="#2a2a2a"/>
-                <circle cx="40" cy="40" r="6" fill="#333" stroke="#444"/>
-              </svg>
+          <article class="product-card reveal" data-product="sembradora" tabindex="0" role="button" aria-label="Ver detalles de Repuestos Sembradora" style="--delay: 0.2s">
+            <div class="product-card__image">
+              <img
+                src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=500&h=500&fit=crop&q=80"
+                alt="Repuestos para Sembradora"
+                loading="lazy">
+              <div class="product-card__overlay" aria-hidden="true">
+                <span class="product-card__overlay-label">
+                  Ver detalles
+                  <svg width="14" height="14" viewBox="0 0 20 20" fill="none">
+                    <path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </div>
             </div>
             <div class="product-card__info">
               <span class="badge badge--sm badge--gray">Hierro Gris</span>
@@ -330,22 +396,20 @@
             </div>
           </article>
 
-          <article class="product-card reveal" style="--delay: 0.25s">
-            <div class="product-card__image" role="img" aria-label="Piezas a medida">
-              <svg viewBox="0 0 80 80" fill="none" aria-hidden="true">
-                <rect x="14" y="24" width="52" height="32" rx="2" stroke="#FF6B00" stroke-width="1.5" fill="#1a1a1a" opacity="0.8"/>
-                <line x1="14" y1="36" x2="66" y2="36" stroke="#FF6B00" stroke-width="0.75" opacity="0.4"/>
-                <line x1="14" y1="44" x2="66" y2="44" stroke="#FF6B00" stroke-width="0.75" opacity="0.4"/>
-                <line x1="34" y1="24" x2="34" y2="56" stroke="#FF6B00" stroke-width="0.75" opacity="0.4"/>
-                <line x1="50" y1="24" x2="50" y2="56" stroke="#FF6B00" stroke-width="0.75" opacity="0.4"/>
-                <circle cx="40" cy="40" r="5" stroke="#FF6B00" stroke-width="1.5" fill="none"/>
-                <line x1="28" y1="16" x2="28" y2="24" stroke="#888" stroke-width="1"/>
-                <line x1="52" y1="16" x2="52" y2="24" stroke="#888" stroke-width="1"/>
-                <line x1="28" y1="16" x2="52" y2="16" stroke="#888" stroke-width="1"/>
-                <line x1="28" y1="56" x2="28" y2="64" stroke="#888" stroke-width="1"/>
-                <line x1="52" y1="56" x2="52" y2="64" stroke="#888" stroke-width="1"/>
-                <line x1="28" y1="64" x2="52" y2="64" stroke="#888" stroke-width="1"/>
-              </svg>
+          <article class="product-card reveal" data-product="medida" tabindex="0" role="button" aria-label="Ver detalles de Piezas a medida" style="--delay: 0.25s">
+            <div class="product-card__image">
+              <img
+                src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=500&h=500&fit=crop&q=80"
+                alt="Piezas a medida"
+                loading="lazy">
+              <div class="product-card__overlay" aria-hidden="true">
+                <span class="product-card__overlay-label">
+                  Ver detalles
+                  <svg width="14" height="14" viewBox="0 0 20 20" fill="none">
+                    <path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </div>
             </div>
             <div class="product-card__info">
               <span class="badge badge--sm badge--orange">Consultar</span>
@@ -356,12 +420,12 @@
         </div>
 
         <p class="products-note reveal">
-          Las imágenes son ilustrativas. Consultanos por especificaciones técnicas y medidas disponibles.
+          Consultanos por especificaciones técnicas, medidas disponibles y lotes de producción.
         </p>
       </div>
     </section>
 
-    <!-- ========== CONTACTO ========== -->
+    <!-- CONTACTO -->
     <section class="section" id="contacto" aria-labelledby="contacto-heading">
       <div class="container">
         <div class="section__header reveal">
@@ -371,7 +435,6 @@
 
         <div class="contact-grid">
 
-          <!-- FORM -->
           <div class="contact-form-wrap reveal">
             <form class="contact-form" id="contact-form" novalidate>
               <div class="form-group">
@@ -380,29 +443,24 @@
                        placeholder="Juan García" autocomplete="name" required>
                 <span class="form-error" id="nombre-error" aria-live="polite"></span>
               </div>
-
               <div class="form-group">
                 <label for="email" class="form-label">Email</label>
                 <input type="email" id="email" name="email" class="form-input"
                        placeholder="juan@empresa.com" autocomplete="email" required>
                 <span class="form-error" id="email-error" aria-live="polite"></span>
               </div>
-
               <div class="form-group">
                 <label for="telefono" class="form-label">Teléfono <span class="form-label__opt">(opcional)</span></label>
                 <input type="tel" id="telefono" name="telefono" class="form-input"
                        placeholder="+54 341 000-0000" autocomplete="tel">
               </div>
-
               <div class="form-group">
                 <label for="mensaje" class="form-label">Mensaje</label>
                 <textarea id="mensaje" name="mensaje" class="form-input form-input--textarea"
                           rows="5" placeholder="Contanos sobre tu consulta o requerimiento..." required></textarea>
                 <span class="form-error" id="mensaje-error" aria-live="polite"></span>
               </div>
-
               <div class="form-feedback" id="form-feedback" aria-live="polite" role="status"></div>
-
               <button type="submit" class="btn btn--orange btn--full" id="form-submit">
                 <span class="btn__text">Enviar consulta</span>
                 <span class="btn__spinner" aria-hidden="true"></span>
@@ -410,11 +468,9 @@
             </form>
           </div>
 
-          <!-- INFO -->
           <div class="contact-info reveal" style="--delay: 0.15s">
             <div class="contact-info__block">
               <h3 class="contact-info__company">Ferrodima SRL</h3>
-
               <ul class="contact-info__list">
                 <li class="contact-info__item">
                   <svg class="contact-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -443,8 +499,6 @@
                 </li>
               </ul>
             </div>
-
-            <!-- WhatsApp CTA -->
             <a href="https://wa.me/5493471430215" target="_blank" rel="noopener noreferrer"
                class="btn btn--whatsapp" aria-label="Escribir por WhatsApp">
               <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -460,18 +514,16 @@
 
   </main>
 
-  <!-- ========== FOOTER ========== -->
+  <!-- FOOTER -->
   <footer class="footer" role="contentinfo">
     <div class="container">
       <div class="footer__grid">
-
         <div class="footer__brand">
           <a href="#inicio" class="nav__logo" aria-label="Ferrodima SRL — Inicio">
             <span class="logo-ferro">FERRO</span><span class="logo-dima">DIMA</span><span class="logo-srl">SRL</span>
           </a>
           <p class="footer__tagline">Fundición de Hierro Nodular y Gris</p>
         </div>
-
         <nav class="footer__nav" aria-label="Navegación del pie">
           <a href="#inicio">Inicio</a>
           <a href="#nosotros">Quiénes somos</a>
@@ -479,37 +531,77 @@
           <a href="#productos">Productos</a>
           <a href="#contacto">Contacto</a>
         </nav>
-
         <div class="footer__social">
-          <!-- Facebook -->
           <a href="https://facebook.com/ferrodimasrl" aria-label="Facebook de Ferrodima" class="social-link" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
             </svg>
           </a>
-          <!-- Instagram -->
           <a href="https://instagram.com/ferrodimasrl" aria-label="Instagram de Ferrodima" class="social-link" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
             </svg>
           </a>
         </div>
-
       </div>
-
       <div class="footer__bottom">
         <p>© 2025 Ferrodima SRL · Desarrollado por <a href="https://radevelopment.com.ar" class="footer__dev" target="_blank" rel="noopener">RA Development</a></p>
       </div>
     </div>
   </footer>
 
-  <!-- ========== WHATSAPP FLOTANTE ========== -->
+  <!-- WHATSAPP FLOTANTE -->
   <a href="https://wa.me/5493471430215" class="fab-whatsapp" target="_blank" rel="noopener noreferrer"
      aria-label="Contactar por WhatsApp">
     <svg viewBox="0 0 24 24" fill="white" aria-hidden="true">
       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
     </svg>
   </a>
+
+  <!-- PRODUCT MODAL -->
+  <div class="product-modal" id="product-modal" role="dialog" aria-modal="true"
+       aria-labelledby="modal-product-title" aria-hidden="true">
+    <button class="product-modal__backdrop" id="modal-backdrop" aria-label="Cerrar"></button>
+    <div class="product-modal__panel">
+      <button class="product-modal__close" id="modal-close" aria-label="Cerrar modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+             width="16" height="16" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div class="product-modal__image-wrap">
+        <img src="" alt="" id="modal-img" class="product-modal__img" loading="lazy">
+        <div class="product-modal__image-overlay"></div>
+        <span class="product-modal__image-badge" id="modal-badge-img"></span>
+      </div>
+
+      <div class="product-modal__body">
+        <div class="product-modal__header">
+          <span class="badge badge--sm" id="modal-badge"></span>
+          <h2 class="product-modal__title" id="modal-product-title"></h2>
+        </div>
+
+        <p class="product-modal__desc" id="modal-desc"></p>
+
+        <div class="product-modal__specs-block">
+          <p class="product-modal__section-label">Especificaciones técnicas</p>
+          <dl class="product-modal__specs" id="modal-specs"></dl>
+        </div>
+
+        <div class="product-modal__use-block">
+          <p class="product-modal__section-label">Aplicaciones</p>
+          <p class="product-modal__use" id="modal-use"></p>
+        </div>
+
+        <div class="product-modal__actions">
+          <a href="#contacto" class="btn btn--orange btn--full modal-cta-link">
+            Consultar disponibilidad
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script src="main.js"></script>
 </body>
