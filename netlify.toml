@@ -1,0 +1,39 @@
+# Ferrodima SRL — Netlify configuration
+# Docs: https://docs.netlify.com/configure-builds/file-based-configuration/
+
+[build]
+  publish = "."          # directorio raíz (sin framework build)
+  command = ""           # sin build step — archivos estáticos directos
+
+# Redirect HTTP → HTTPS
+[[redirects]]
+  from   = "http://ferrodima.com.ar/*"
+  to     = "https://ferrodima.com.ar/:splat"
+  status = 301
+  force  = true
+
+# Cache control: assets con hash en nombre → inmutables
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# HTML siempre revalida
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# Security headers
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options        = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy        = "strict-origin-when-cross-origin"
+    Permissions-Policy     = "camera=(), microphone=(), geolocation=()"
